@@ -8,15 +8,19 @@
 #PS1="\[\e[1;35m\][❤\u@\h \W ❤]\$ \[\e[0m\]"
 
 # Alternate bash prompt: [❤seelen@nerv-rocky ~ ❤]$ 
-PS1="\[\e[1;35m\][❤notseelen@\h \W ❤]\$ \[\e[0m\]"
+PS1="\[\e[1;35m\][❤seelen@\h \W ❤]\$ \[\e[0m\]"
+# PS1="\[\e[1;35m\][❤\u@\h \W ❤]\$ \[\e[0m\]"
 
 # Custom Aliases
 alias hotvim='vi /home/jolson/cheatsheets/vim'
 alias hotbash='vi /home/jolson/cheatsheets/bash'
 alias journal='vi /home/jolson/softskills'
 alias cnote='vi /home/jolson/amai-aijou/C-Programming-A-Modern-Approach/c-notes'
+alias csnote='vi /home/jolson/amai-aijou/Computer-Systems-A-Programmers-Perspective/csapp-notes'
+alias infnote='vi /home/jolson/amai-aijou/An-infinite-descent-into-pure-mathematics/infinite-descent-notes'
 alias lastless='fc -s | less'
 alias gonote='vi /home/jolson/code/lets-go'
+alias vi='vim'
 
 #------------------#
 # Custom Functions #
@@ -41,3 +45,6 @@ cevi() {
 	vi $1.c
 	fi
 }
+
+pvi() {
+	if ! [ -f $1 ]; then
